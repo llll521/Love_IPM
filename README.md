@@ -5,7 +5,7 @@ Generative auto-scoring typically pairs lengthy prompts with brief numerical tar
 
 
 
-#### Note: The code we present is an example based on experiments conducted with Llama-3.1-8B-Instruct on the Chinese-QA dataset. The model foundation and dataset should be modified according to actual running conditions.
+
 
 ## Project Structure.
 ```plaintext
@@ -158,5 +158,8 @@ Save inference results
 
 The source code in this repository is released under the MIT License.
 See the `LICENSE` file for details.
+
+
+#### Note: The code we present is an example based on experiments conducted with Llama-3.1-8B-Instruct on the Chinese-QA dataset. The model foundation and dataset should be modified according to actual running conditions.
 
 
