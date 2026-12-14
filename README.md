@@ -12,16 +12,12 @@ Generative auto-scoring typically pairs lengthy prompts with brief numerical tar
 .
 ├── argument_utils.py       # Command-line argument configuration
 ├── config.yaml             # DeepSpeed configuration file
-├── Datasets_utils                    # Data-related modules
+├── Datasets                 # Data-related modules
 │   ├── __init__.py
 │   ├── data_utils.py       # Data processing utilities
 │   └── qa_dataset.py       # QA dataset processing
-├── Datasets                    # Experiment Datasets
-│   ├──Public Datasets
-│       ├── Mohler Datasets
-│       ├── AES-ENEM Datasets    
-│   ├──Ours Datasets
-│       ├── Chinese-QA Datasets     
+├── datasets                    # Experiment Datasets
+  ├── Chinese-QA Datasets     
 ├── train_utils.py          # Training helper functions
 ├── train.py                # Main training script
 ├── trainer.py              # Trainer class
