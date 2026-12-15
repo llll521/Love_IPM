@@ -86,7 +86,7 @@ def get_example(examples):
     return example_str
 
 #prompt
-def apply_prompt(self, example):
+def apply_prompt(example):
     question = example["question"]
     answer = example["answer"]
     score = example["human_score"]
