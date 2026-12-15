@@ -40,9 +40,7 @@ class QARawDateset(object):
         prompt += "user\nTask description: You are a professional computer teacher. You will assign a reasonable score to answers regarding computer-related questions, with the score not exceeding 5 points.<|eot_id|>\n"
 
         prompt += f"question：{question}\n"
-        # ex_str = self.get_example(example)
-        # if ex_str is not None:
-        #     prompt += ex_str
+
         prompt += f"Pending rating response：{answer}\n"
         prompt += "Directly provide the final score. The output format is: \nFinal score: Score<|end_header_id|>\n"
 
