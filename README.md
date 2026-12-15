@@ -156,6 +156,6 @@ The source code in this repository is released under the MIT License.
 See the `LICENSE` file for details.
 
 
-#### Note: The code we present is an example based on experiments conducted with Llama-3.1-8B-Instruct on the Chinese-QA dataset. The model foundation and dataset should be modified according to actual running conditions.
+#### Note: The code we present is an example based on experiments conducted with Llama-3.1-8B-Instruct on the Mohler dataset. The model foundation and dataset should be modified according to actual running conditions.
 
 
